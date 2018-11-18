@@ -9,7 +9,6 @@ yarn.lock
 .DS_Store
 
 # IDE
-.vscode
 .idea
 *.swp
 *.swo
@@ -21,3 +20,4 @@ parts
 stage
 snap
 *.snap
+config.bat
