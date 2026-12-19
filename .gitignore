@@ -20,4 +20,3 @@ parts
 stage
 snap
 *.snap
-config.bat
